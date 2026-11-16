@@ -40,6 +40,14 @@ Archivist on that date before publishing.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-11-15
+
+- **WarHeatMap mobile event view.** Polished the mobile event view: a pinned Back and Close header that respects the phone's safe area, swipe and back-gesture to close, and an Open full event page link.
+- **WarHeatMap news popup.** Redesigned the desktop news popup with a link to the full event page, a context section and accessibility labels.
+- **WarHeatMap live badge.** Diagnosed and fixed a bug that left the LIVE badge reading "update unavailable" after an event was opened and closed.
+
+These lines are the seat's own report.
+
 ### 2026-11-11
 
 - **WarHeatMap community card.** Added a community chat card to the Talk page and confirmed it live: a plain link that opens in a new tab, with no embedded widget.
