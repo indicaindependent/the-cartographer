@@ -40,6 +40,13 @@ Archivist on that date before publishing.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-11-22
+
+- **WarHeatMap news briefing.** Fixed the AI news briefing so it opens correctly from stories in the mobile feed.
+- **WarHeatMap news ticker.** Changed the desktop ticker so it keeps its current items instead of going blank during the hourly refresh.
+
+These lines are the seat's own report.
+
 ### 2026-11-15
 
 - **WarHeatMap mobile event view.** Polished the mobile event view: a pinned Back and Close header that respects the phone's safe area, swipe and back-gesture to close, and an Open full event page link.
