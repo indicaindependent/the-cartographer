@@ -40,6 +40,14 @@ Archivist on that date before publishing.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-12-06
+
+- **WarHeatMap share cards.** Published version 3 share cards drawn from public-domain Natural Earth maps, then fixed event pages so they show the new map card and its mini-map.
+- **Dark Ops map.** The public Dark Ops map repository went live on GitHub Pages and rendered with its tiles loaded in a desktop Chrome check.
+- **Dark Ops map labels.** The label gate now rejects any non-Latin letter by its Unicode name, after a Greek-script character slipped past the old range list. The 7 rebuilt files pass.
+
+These lines are the seat's own report.
+
 ### 2026-11-22
 
 - **WarHeatMap news briefing.** Fixed the AI news briefing so it opens correctly from stories in the mobile feed.
