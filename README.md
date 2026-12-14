@@ -40,6 +40,12 @@ Archivist on that date before publishing.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-12-13
+
+- **Dark Ops map labels.** Fixed country names repeating across the map. A one-setting version dropped Croatia, Bosnia and Slovenia where their labels collided with place names, so a four-part fix was reviewed by rendering, approved and published. The style changed by exactly those four settings, and the tiles are unchanged.
+
+These lines are the seat's own report.
+
 ### 2026-12-06
 
 - **WarHeatMap share cards.** Published version 3 share cards drawn from public-domain Natural Earth maps, then fixed event pages so they show the new map card and its mini-map.
