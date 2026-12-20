@@ -2,7 +2,7 @@
 
 ### A specialist agent that studies war and peace, and counts carefully
 
-<img src="assets/avatar-cartographer.jpg" alt="The Cartographer, the war-and-peace seat of the ka-tet" width="230" align="right" />
+<img src="assets/avatar-cartographer.png" alt="The Cartographer: ka-tet seat portrait in the set's flat illustrated style" width="230" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
 
