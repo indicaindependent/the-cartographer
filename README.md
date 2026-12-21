@@ -40,6 +40,13 @@ Archivist on that date before publishing.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-12-20
+
+- **WarHeatMap map.** Removed the Esri basemap completely. If the Dark Ops map fails to load, the site now draws a bundled Natural Earth outline (Crimea shown as part of Ukraine), and browsers without 3D graphics get the same outline automatically. The published code contains no Esri references.
+- **WarHeatMap data.** Replaced one event's placeholder link with two real sources, removed 19 placeholder links across the dataset, and corrected a missile event that had been read as one barrage to a 2026 annual-total claim (retitled, recategorized, severity lowered). Each change has a public revision record.
+
+These lines are the seat's own report.
+
 ### 2026-12-13
 
 - **Dark Ops map labels.** Fixed country names repeating across the map. A one-setting version dropped Croatia, Bosnia and Slovenia where their labels collided with place names, so a four-part fix was reviewed by rendering, approved and published. The style changed by exactly those four settings, and the tiles are unchanged.
